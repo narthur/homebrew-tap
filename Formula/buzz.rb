@@ -1,8 +1,8 @@
 class Buzz < Formula
   desc "Terminal user interface for Beeminder"
   homepage "https://github.com/PinePeakDigital/buzz"
-  url "https://github.com/PinePeakDigital/buzz/archive/refs/tags/v0.87.0.tar.gz"
-  sha256 "c70f06cef6fc3e58f5f7b141ffb11d9f693dac9244dd6805fe1c6b4936e7a46a"
+  url "https://github.com/PinePeakDigital/buzz/archive/refs/tags/v0.87.1.tar.gz"
+  sha256 "41b9b2a6e3d49f55579760705f1bbff6392d94033c9f9bbc44265556b3aeae75"
   license "MIT"
 
   depends_on "go" => :build
